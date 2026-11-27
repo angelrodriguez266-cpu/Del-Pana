@@ -1,0 +1,13 @@
+# Dependencias y entorno
+node_modules/
+.env
+.env.*
+
+# Vercel
+.vercel/
+
+# Archivos del sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

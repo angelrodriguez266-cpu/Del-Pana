@@ -1,0 +1,55 @@
+/* ==========================================================================
+   VARIABLES & DESIGN TOKENS — DEL PANA BARBER CLUB
+   ========================================================================== */
+
+:root {
+  /* Paleta cromática oficial */
+  --color-onyx: #171716;
+  --color-onyx-deep: #111110;
+  --color-espresso: #30251F;
+  --color-espresso-soft: #241C18;
+  --color-champagne: #D4BD96;
+  --color-champagne-light: #E2CFAF;
+  --color-ivory: #EEE8DC;
+  --color-ivory-muted: rgba(238, 232, 220, 0.78);
+  --color-burgundy: #632F32;
+  --color-burgundy-dark: #451E21;
+  --color-red-accent: #A7192D;
+
+  /* Superficies y bordes translúcidos */
+  --border-champagne: rgba(212, 189, 150, 0.48);
+  --border-champagne-subtle: rgba(212, 189, 150, 0.22);
+  --border-champagne-strong: rgba(212, 189, 150, 0.82);
+  --border-burgundy: rgba(167, 25, 45, 0.55);
+  --surface-header-scrolled: rgba(23, 23, 22, 0.92);
+  --surface-card: linear-gradient(165deg, rgba(48, 37, 31, 0.58) 0%, rgba(23, 23, 22, 0.92) 100%);
+  --surface-modal: linear-gradient(160deg, #211A17 0%, #171716 100%);
+
+  /* Tipografías */
+  --font-display: 'Barlow Condensed', Impact, 'Arial Narrow', sans-serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-script: 'Great Vibes', cursive;
+
+  /* Contenedor y espaciados */
+  --container-max: 1280px;
+  --container-pad: clamp(1.15rem, 3vw, 2.5rem);
+  --header-height: 86px;
+
+  /* Radios */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* Sombras */
+  --shadow-soft: 0 14px 36px rgba(0, 0, 0, 0.45);
+  --shadow-elevated: 0 24px 56px rgba(0, 0, 0, 0.68);
+  --shadow-burgundy-glow: 0 8px 28px rgba(167, 25, 45, 0.34);
+  --shadow-champagne-glow: 0 8px 26px rgba(212, 189, 150, 0.24);
+
+  /* Transiciones */
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 200ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-base: 340ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-slow: 650ms cubic-bezier(0.22, 1, 0.36, 1);
+}

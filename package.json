@@ -1,0 +1,10 @@
+{
+  "name": "del-pana-barber-club",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio web oficial de Del Pana Barber Club",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  }
+}

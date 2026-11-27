@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Del Pana Barber Club | Cortes, Barba y Cuidado Masculino</title>
+  <meta name="description" content="Del Pana Barber Club: cortes personalizados, arreglo de barba, afeitado tradicional y cuidado masculino con estilo, carácter y atención al detalle.">
+  <meta name="theme-color" content="#171716">
+
+  <!-- Favicon oficial -->
+  <link rel="icon" type="image/png" href="Images/Logo icono.png">
+
+  <!-- Tipografías: Display condensada, Sans moderna y Script complementaria -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Hojas de estilo modulares -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- =========================================================
+       A. HEADER / NAVEGACIÓN
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#inicio" class="brand-logo" aria-label="Del Pana Barber Club — Ir al inicio">
+        <img src="Images/Logo principal.png" alt="Logotipo oficial de Del Pana Barber Club" width="185" height="75">
+      </a>
+
+      <nav class="primary-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link is-active" data-nav-link>Inicio</a></li>
+          <li><a href="#servicios" class="nav-link" data-nav-link>Servicios</a></li>
+          <li><a href="#galeria" class="nav-link" data-nav-link>Galería</a></li>
+          <li><a href="#nosotros" class="nav-link" data-nav-link>Nosotros</a></li>
+          <li><a href="#contacto" class="nav-link" data-nav-link>Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#agenda" class="btn btn-burgundy-pill header-cta" data-booking-link>
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="2.5"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+            <path d="M9 15l2 2 4-4"></path>
+          </svg>
+          <span>Agenda tu cita</span>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Abrir menú de navegación"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menú móvil desplegable -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-backdrop" data-close-drawer></div>
+    <nav class="mobile-drawer-panel" aria-label="Menú móvil">
+      <div class="mobile-drawer-header">
+        <img src="Images/Logo icono.png" alt="Emblema Del Pana Barber Club" class="mobile-crest" width="46" height="58">
+        <button type="button" class="drawer-close" id="drawer-close" aria-label="Cerrar menú">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <ul class="mobile-nav-list">
+        <li><a href="#inicio" class="mobile-nav-link is-active" data-mobile-link>Inicio</a></li>
+        <li><a href="#servicios" class="mobile-nav-link" data-mobile-link>Servicios</a></li>
+        <li><a href="#galeria" class="mobile-nav-link" data-mobile-link>Galería</a></li>
+        <li><a href="#nosotros" class="mobile-nav-link" data-mobile-link>Nosotros</a></li>
+        <li><a href="#contacto" class="mobile-nav-link" data-mobile-link>Contacto</a></li>
+      </ul>
+
+      <div class="mobile-drawer-footer">
+        <a href="#agenda" class="btn btn-burgundy-pill btn-full" data-mobile-link data-booking-link>
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="2.5"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+            <path d="M9 15l2 2 4-4"></path>
+          </svg>
+          <span>Agenda tu cita</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <main id="contenido-principal">
+    <!-- =========================================================
+         B. HERO / PORTADA PRINCIPAL
+         ========================================================= -->
+    <section class="hero-section" id="inicio" aria-labelledby="hero-heading">
+      <div class="hero-frame">
+        <!-- Detalles ornamentales superiores del marco -->
+        <span class="frame-corner frame-corner--tl" aria-hidden="true"></span>
+        <span class="frame-corner frame-corner--tr" aria-hidden="true"></span>
+
+        <!-- Franjas diagonales en borgoña y marfil/champagne en esquinas inferiores -->
+        <span class="hero-corner-ribbon hero-corner-ribbon--left" aria-hidden="true"></span>
+        <span class="hero-corner-ribbon hero-corner-ribbon--right" aria-hidden="true"></span>
+
+        <div class="container hero-grid">
+          <!-- Columna izquierda: Mensaje principal -->
+          <div class="hero-content" data-reveal="fade-up">
+            <h1 class="hero-title" id="hero-heading">
+              <span>TU ESTILO,</span>
+              <span>EN BUENAS MANOS</span>
+            </h1>
+
+            <svg class="brand-swoosh hero-swoosh" viewBox="0 0 320 22" fill="none" aria-hidden="true">
+              <path d="M4 17C82 4 202 3 316 14C224 9 102 10 4 17Z" fill="url(#swooshGradHero)"/>
+              <defs>
+                <linearGradient id="swooshGradHero" x1="4" y1="12" x2="316" y2="12" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#632F32" stop-opacity="0.35"/>
+                  <stop offset="45%" stop-color="#A7192D"/>
+                  <stop offset="100%" stop-color="#632F32" stop-opacity="0.2"/>
+                </linearGradient>
+              </defs>
+            </svg>
+
+            <p class="hero-subtitle">
+              Cortes, barba y cuidado masculino con estilo, carácter y atención al detalle.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#servicios" class="btn btn-champagne">
+                <span>Nuestros servicios</span>
+                <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="13 6 19 12 13 18"></polyline>
+                </svg>
+              </a>
+
+              <a href="#agenda" class="btn btn-burgundy-outline" data-booking-link>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2.5"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                  <path d="M9 15l2 2 4-4"></path>
+                </svg>
+                <span>Agenda tu cita</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Columna derecha: Fotografía protagonista integrada -->
+          <div class="hero-visual" data-reveal="fade-in">
+            <div class="hero-ambient-glow" aria-hidden="true"></div>
+            <figure class="hero-figure">
+              <img
+                src="Images/Barbero-uniforme-con-logo.jpg"
+                alt="Barbero profesional de Del Pana Barber Club con delantal bordado en el interior de la barbería"
+                class="hero-image"
+                width="1024"
+                height="1536"
+                fetchpriority="high"
+              >
+            </figure>
+          </div>
+        </div>
+
+        <!-- Indicador visual de desplazamiento hacia abajo -->
+        <a href="#nosotros" class="scroll-indicator" aria-label="Desplazarse hacia la sección Nosotros">
+          <span class="scroll-indicator-mouse">
+            <span class="scroll-indicator-wheel"></span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <!-- =========================================================
+         C. NOSOTROS
+         ========================================================= -->
+    <section class="about-section section-pad" id="nosotros" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <!-- Columna izquierda: Fotografía de la experiencia en el establecimiento -->
+        <div class="about-visual" data-reveal="fade-right">
+          <div class="about-photo-frame">
+            <img
+              src="Images/Retrato-cinematográfico-en-la-barbería.jpg"
+              alt="Experiencia de cliente en sillón clásico dentro del establecimiento Del Pana Barber Club"
+              class="about-image"
+              width="1024"
+              height="1536"
+              loading="lazy"
+              decoding="async"
+            >
+            <div class="about-photo-vignette" aria-hidden="true"></div>
+          </div>
+
+          <div class="about-seal-badge" aria-hidden="true">
+            <img src="Images/Logo sello.png" alt="" width="112" height="112" loading="lazy">
+          </div>
+        </div>
+
+        <!-- Columna derecha: Identidad y propósito -->
+        <div class="about-content" data-reveal="fade-left">
+          <p class="section-kicker">
+            <span class="kicker-slashes" aria-hidden="true">//</span>
+            <span>NOSOTROS</span>
+            <span class="kicker-slashes" aria-hidden="true">//</span>
+          </p>
+
+          <h2 class="section-title" id="about-heading">MÁS QUE UNA BARBERÍA</h2>
+
+          <p class="about-text">
+            Del Pana es un espacio creado para el hombre que valora su imagen, su estilo y la buena atención. Aquí combinamos tradición, experiencia y una visión moderna del cuidado masculino.
+          </p>
+
+          <div class="about-pillars" aria-label="Valores de la marca">
+            <div class="about-pillar">
+              <span class="pillar-star" aria-hidden="true">✦</span>
+              <span>Atención cercana y auténtica</span>
+            </div>
+            <div class="about-pillar">
+              <span class="pillar-star" aria-hidden="true">✦</span>
+              <span>Precisión artesanal y estilo moderno</span>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <button type="button" class="btn btn-champagne" id="open-story-modal" aria-haspopup="dialog" aria-controls="story-modal">
+              <span>Conócenos</span>
+              <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="13 6 19 12 13 18"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <!-- =========================================================
+         D. SERVICIOS
+         ========================================================= -->
+    <section class="services-section section-pad" id="servicios" aria-labelledby="services-heading">
+      <div class="container services-layout">
+        <!-- Encabezado lateral izquierdo coherente con el wireframe -->
+        <div class="services-intro" data-reveal="fade-up">
+          <p class="section-kicker">
+            <span class="kicker-slashes" aria-hidden="true">//</span>
+            <span>SERVICIOS</span>
+            <span class="kicker-slashes" aria-hidden="true">//</span>
+          </p>
+
+          <h2 class="section-title services-heading" id="services-heading">
+            <span>CUIDADO</span>
+            <span>COMPLETO</span>
+            <span>PARA TU ESTILO</span>
+          </h2>
+
+          <svg class="brand-swoosh services-swoosh" viewBox="0 0 240 20" fill="none" aria-hidden="true">
+            <path d="M4 15C64 4 154 3 236 13C166 9 78 10 4 15Z" fill="url(#swooshGradServices)"/>
+            <defs>
+              <linearGradient id="swooshGradServices" x1="4" y1="10" x2="236" y2="10" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#632F32" stop-opacity="0.35"/>
+                <stop offset="50%" stop-color="#A7192D"/>
+                <stop offset="100%" stop-color="#632F32" stop-opacity="0.2"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+
+        <!-- Cuatro tarjetas visuales de servicios -->
+        <div class="services-grid">
+          <!-- 1. Corte personalizado -->
+          <article class="service-card" data-reveal="fade-up" data-delay="1" tabindex="0" data-service-select="Corte personalizado">
+            <div class="service-card-media">
+              <img
+                src="Images/servicio-corte.jpg"
+                alt="Corte personalizado con degradado de precisión en Del Pana Barber Club"
+                width="800"
+                height="800"
+                loading="lazy"
+                decoding="async"
+              >
+              <div class="service-card-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="service-card-body">
+              <div class="service-card-header">
+                <span class="service-icon" aria-hidden="true">
+                  <!-- Icono lineal de tijeras de barbero -->
+                  <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="9" cy="24" r="3.5"></circle>
+                    <circle cx="23" cy="24" r="3.5"></circle>
+                    <line x1="11.5" y1="21.5" x2="24" y2="5"></line>
+                    <line x1="20.5" y1="21.5" x2="8" y2="5"></line>
+                    <circle cx="16" cy="15.5" r="1"></circle>
+                  </svg>
+                </span>
+                <h3 class="service-title">Corte personalizado</h3>
+              </div>
+              <p class="service-desc">Asesoría de imagen, degradados limpios y acabado a tijera según tus facciones.</p>
+            </div>
+          </article>
+
+          <!-- 2. Arreglo de barba -->
+          <article class="service-card" data-reveal="fade-up" data-delay="2" tabindex="0" data-service-select="Arreglo de barba">
+            <div class="service-card-media">
+              <img
+                src="Images/servicio-barba.jpg"
+                alt="Arreglo y perfilado de barba con líneas definidas"
+                width="800"
+                height="800"
+                loading="lazy"
+                decoding="async"
+              >
+              <div class="service-card-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="service-card-body">
+              <div class="service-card-header">
+                <span class="service-icon" aria-hidden="true">
+                  <!-- Icono lineal de barba y bigote -->
+                  <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 13c0 8.5 5 14 11 14s11-5.5 11-14c-2.8 1.5-5.2 1.2-7.5-.5-1.3-1-2.5-1-3.5 0-1-1-2.2-1-3.5 0C10.2 14.2 7.8 14.5 5 13z"></path>
+                    <path d="M11.5 17.5c1.5 1.2 3 1.5 4.5 1.5s3-.3 4.5-1.5"></path>
+                  </svg>
+                </span>
+                <h3 class="service-title">Arreglo de barba</h3>
+              </div>
+              <p class="service-desc">Diseño simétrico, esculpido de volumen e hidratación con bálsamos selectos.</p>
+            </div>
+          </article>
+
+          <!-- 3. Afeitado tradicional -->
+          <article class="service-card" data-reveal="fade-up" data-delay="3" tabindex="0" data-service-select="Afeitado tradicional">
+            <div class="service-card-media">
+              <img
+                src="Images/servicio-afeitado.jpg"
+                alt="Afeitado tradicional con brocha clásica y espuma tibia"
+                width="800"
+                height="800"
+                loading="lazy"
+                decoding="async"
+              >
+              <div class="service-card-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="service-card-body">
+              <div class="service-card-header">
+                <span class="service-icon" aria-hidden="true">
+                  <!-- Icono lineal de navaja clásica de barbero -->
+                  <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 9l11 8-2.5 3L4 12.5 6 9z"></path>
+                    <path d="M17 17c4 2.8 7.8 4.2 11 4.2-1.8 2.8-5.5 3.8-10.5 2.2"></path>
+                    <circle cx="16.8" cy="17.2" r="1.2"></circle>
+                  </svg>
+                </span>
+                <h3 class="service-title">Afeitado tradicional</h3>
+              </div>
+              <p class="service-desc">Ritual clásico con toalla caliente, espuma densa a brocha y navaja libre.</p>
+            </div>
+          </article>
+
+          <!-- 4. Cuidado masculino -->
+          <article class="service-card" data-reveal="fade-up" data-delay="4" tabindex="0" data-service-select="Cuidado masculino">
+            <div class="service-card-media">
+              <img
+                src="Images/servicio-cuidado.jpg"
+                alt="Productos premium de cuidado masculino y estilizado capilar"
+                width="800"
+                height="800"
+                loading="lazy"
+                decoding="async"
+              >
+              <div class="service-card-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="service-card-body">
+              <div class="service-card-header">
+                <span class="service-icon" aria-hidden="true">
+                  <!-- Icono lineal de envase de pomada/cuidado -->
+                  <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <ellipse cx="16" cy="11" rx="9" ry="3.2"></ellipse>
+                    <path d="M7 11v10.5c0 2 4 3.5 9 3.5s9-1.5 9-3.5V11"></path>
+                    <path d="M7 15.5c0 2 4 3.5 9 3.5s9-1.5 9-3.5"></path>
+                  </svg>
+                </span>
+                <h3 class="service-title">Cuidado masculino</h3>
+              </div>
+              <p class="service-desc">Revitalización facial, exfoliación y estilizado con fórmulas de alto desempeño.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <!-- =========================================================
+         E. GALERÍA
+         ========================================================= -->
+    <section class="gallery-section section-pad" id="galeria" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header-center" data-reveal="fade-up">
+          <h2 class="section-kicker-heading" id="gallery-heading">
+            <span class="kicker-slashes" aria-hidden="true">//</span>
+            <span>GALERÍA</span>
+            <span class="kicker-slashes" aria-hidden="true">//</span>
+          </h2>
+        </div>
+
+        <div class="carousel" id="gallery-carousel" aria-roledescription="carrusel" aria-label="Galería de trabajos y ambiente de Del Pana Barber Club" data-reveal="fade-up">
+          <button
+            type="button"
+            class="carousel-btn carousel-btn--prev"
+            id="carousel-prev"
+            aria-label="Ver fotografías anteriores"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="11 18 5 12 11 6"></polyline>
+            </svg>
+          </button>
+
+          <div class="carousel-viewport" id="carousel-viewport" tabindex="0">
+            <div class="carousel-track" id="carousel-track">
+              <!-- Slide 1 -->
+              <figure class="gallery-card" data-lightbox-src="Images/Retrato-cinematográfico-en-la-barbería.jpg" data-lightbox-caption="Estilo contemporáneo y atención de primera en Del Pana">
+                <img
+                  src="Images/Retrato-cinematográfico-en-la-barbería.jpg"
+                  alt="Resultado de corte texturizado y barba perfilada en cliente dentro de Del Pana"
+                  width="1024"
+                  height="1536"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <figcaption class="gallery-card-caption">
+                  <span>Estilo &amp; Carácter</span>
+                </figcaption>
+              </figure>
+
+              <!-- Slide 2 -->
+              <figure class="gallery-card" data-lightbox-src="Images/servicio-corte.jpg" data-lightbox-caption="Degradado limpio y trabajo de máquina con precisión milimétrica">
+                <img
+                  src="Images/servicio-corte.jpg"
+                  alt="Detalle lateral de corte fade y textura superior realizado con máquina"
+                  width="800"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <figcaption class="gallery-card-caption">
+                  <span>Fade de Precisión</span>
+                </figcaption>
+              </figure>
+
+              <!-- Slide 3 -->
+              <figure class="gallery-card" data-lightbox-src="Images/Barbero-uniforme-con-logo.jpg" data-lightbox-caption="Maestría artesanal con sello e identidad Del Pana">
+                <img
+                  src="Images/Barbero-uniforme-con-logo.jpg"
+                  alt="Barbero de Del Pana con uniforme negro, detalles borgoña y herramientas profesionales"
+                  width="1024"
+                  height="1536"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <figcaption class="gallery-card-caption">
+                  <span>Maestría Del Pana</span>
+                </figcaption>
+              </figure>
+
+              <!-- Slide 4 -->
+              <figure class="gallery-card" data-lightbox-src="Images/servicio-barba.jpg" data-lightbox-caption="Perfilado simétrico de barba y definición limpia de contornos">
+                <img
+                  src="Images/servicio-barba.jpg"
+                  alt="Resultado de arreglo de barba tupida con líneas definidas"
+                  width="800"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <figcaption class="gallery-card-caption">
+                  <span>Barba Esculpida</span>
+                </figcaption>
+              </figure>
+
+              <!-- Slide 5 -->
+              <figure class="gallery-card" data-lightbox-src="Images/Corte-clásico-en-barbería-de-lujo.jpg" data-lightbox-caption="Técnica clásica y moderna en cada sesión">
+                <img
+                  src="Images/Corte-clásico-en-barbería-de-lujo.jpg"
+                  alt="Barbero realizando corte clásico en ambiente de barbería de lujo Del Pana"
+                  width="1086"
+                  height="1448"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <figcaption class="gallery-card-caption">
+                  <span>Cortes con Estilo</span>
+                </figcaption>
+              </figure>
+
+              <!-- Slide 6 -->
+              <figure class="gallery-card" data-lightbox-src="Images/servicio-afeitado.jpg" data-lightbox-caption="Ritual de espuma tibia con brocha tradicional">
+                <img
+                  src="Images/servicio-afeitado.jpg"
+                  alt="Aplicación de espuma de afeitar con brocha de madera clásica"
+                  width="800"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <figcaption class="gallery-card-caption">
+                  <span>Ritual Clásico</span>
+                </figcaption>
+              </figure>
+
+              <!-- Slide 7 -->
+              <figure class="gallery-card" data-lightbox-src="Images/Poster-cliente.jpg" data-lightbox-caption="Identidad visual y presencia masculina en Del Pana">
+                <img
+                  src="Images/Poster-cliente.jpg"
+                  alt="Cliente con capa oficial de Del Pana Barber Shop"
+                  width="1024"
+                  height="1536"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <figcaption class="gallery-card-caption">
+                  <span>Sello Propio</span>
+                </figcaption>
+              </figure>
+
+              <!-- Slide 8 -->
+              <figure class="gallery-card" data-lightbox-src="Images/Logo-mockup-web.jpg" data-lightbox-caption="Emblema arquitectónico exterior de Del Pana">
+                <img
+                  src="Images/Logo-mockup-web.jpg"
+                  alt="Señalética exterior con el monograma DP de Del Pana Barber Club"
+                  width="1000"
+                  height="1286"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <figcaption class="gallery-card-caption">
+                  <span>Nuestro Espacio</span>
+                </figcaption>
+              </figure>
+
+              <!-- Slide 9 -->
+              <figure class="gallery-card" data-lightbox-src="Images/Tarjetas-de-presentacion.jpg" data-lightbox-caption="Cuidado por el detalle en toda la experiencia Del Pana">
+                <img
+                  src="Images/Tarjetas-de-presentacion.jpg"
+                  alt="Tarjetas de presentación con el sello y logotipo oficial de Del Pana"
+                  width="1500"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <figcaption class="gallery-card-caption">
+                  <span>Identidad Est. 2026</span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <button
+            type="button"
+            class="carousel-btn carousel-btn--next"
+            id="carousel-next"
+            aria-label="Ver fotografías siguientes"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="13 6 19 12 13 18"></polyline>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Paginación del carrusel -->
+        <div class="carousel-dots" id="carousel-dots" role="tablist" aria-label="Paginación de galería"></div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <!-- =========================================================
+         F. AGENDA TU CITA
+         ========================================================= -->
+    <section class="booking-section" id="agenda" aria-labelledby="booking-heading">
+      <div class="booking-bg" aria-hidden="true">
+        <img
+          src="Images/agenda-herramientas.jpg"
+          alt=""
+          width="1600"
+          height="873"
+          loading="lazy"
+          decoding="async"
+        >
+        <div class="booking-bg-overlay"></div>
+      </div>
+
+      <div class="container booking-content" data-reveal="fade-up">
+        <h2 class="section-kicker-heading booking-title" id="booking-heading">
+          <span class="kicker-slashes" aria-hidden="true">//</span>
+          <span>AGENDA TU CITA</span>
+          <span class="kicker-slashes" aria-hidden="true">//</span>
+        </h2>
+
+        <p class="booking-subtitle">Tu próximo corte está a un clic.</p>
+
+        <!--
+          ENLACE DE RESERVAS / WHATSAPP EDITABLE:
+          Configura la URL definitiva en js/config.js (SITE_CONFIG.bookingUrl)
+          o reemplaza directamente el atributo href de este botón.
+        -->
+        <a
+          href="#reservar"
+          class="btn btn-booking-hero"
+          id="cta-booking-btn"
+          data-open-booking
+        >
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="2.5"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+            <path d="M9 15l2 2 4-4"></path>
+          </svg>
+          <span>Agendar ahora</span>
+          <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="13 6 19 12 13 18"></polyline>
+          </svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <div class="section-divider" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       G. FOOTER / PIE DE PÁGINA
+       ========================================================= -->
+  <footer class="site-footer" id="contacto">
+    <div class="footer-frame">
+      <span class="frame-corner frame-corner--tl" aria-hidden="true"></span>
+      <span class="frame-corner frame-corner--tr" aria-hidden="true"></span>
+      <div class="footer-barber-stripe" aria-hidden="true"></div>
+
+      <div class="container footer-grid">
+        <!-- Columna 1: Logotipo oficial -->
+        <div class="footer-col footer-brand">
+          <a href="#inicio" class="footer-logo-link" aria-label="Del Pana Barber Club — Volver arriba">
+            <img
+              src="Images/Logo principal.png"
+              alt="Logotipo oficial de Del Pana Barber Club"
+              width="210"
+              height="85"
+              loading="lazy"
+            >
+          </a>
+          <p class="footer-tagline">Estilo, carácter y tradición en cada detalle.</p>
+        </div>
+
+        <!-- Columna 2: Menú de navegación -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Navegación</h3>
+          <ul class="footer-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 3: Información de contacto y ubicación editables (Placeholders identificables) -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Contacto</h3>
+          <ul class="footer-contact-list">
+            <li>
+              <svg class="footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+              <!-- EDITABLE: Reemplazar con número real de teléfono / WhatsApp -->
+              <a href="#agenda" data-contact-phone data-open-booking class="placeholder-field" title="Espacio editable para teléfono o WhatsApp">
+                [+00 000 000 0000 — Teléfono / WhatsApp]
+              </a>
+            </li>
+            <li>
+              <svg class="footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <!-- EDITABLE: Reemplazar con dirección y ciudad reales -->
+              <span data-contact-location class="placeholder-field" title="Espacio editable para dirección y ciudad">
+                [Dirección del local, Ciudad]
+              </span>
+            </li>
+            <li>
+              <svg class="footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <!-- EDITABLE: Reemplazar con correo electrónico oficial -->
+              <a href="#contacto" data-contact-email class="placeholder-field" title="Espacio editable para correo electrónico">
+                [correo@tudominio.com]
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Columna 4: Horarios editables -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Horario</h3>
+          <div class="footer-schedule">
+            <svg class="footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <polyline points="12 7 12 12 15.5 14"></polyline>
+            </svg>
+            <!-- EDITABLE: Reemplazar con días y horario de atención reales -->
+            <div data-contact-hours class="placeholder-field" title="Espacio editable para horario de atención">
+              <p>[Días de atención]</p>
+              <p>[00:00 a.m. – 00:00 p.m.]</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna 5: Redes sociales editables -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Síguenos</h3>
+          <div class="footer-socials">
+            <!-- EDITABLE: Configurar URLs reales en js/config.js o en cada atributo href -->
+            <a href="#contacto" class="social-link" data-social-instagram aria-label="Instagram (enlace editable)" title="Configurar enlace de Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="#contacto" class="social-link" data-social-tiktok aria-label="TikTok (enlace editable)" title="Configurar enlace de TikTok">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+              </svg>
+            </a>
+            <a href="#contacto" class="social-link" data-social-youtube aria-label="YouTube (enlace editable)" title="Configurar enlace de YouTube">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="currentColor" stroke="none"></polygon>
+              </svg>
+            </a>
+          </div>
+          <p class="footer-social-hint">[Enlaces sociales editables]</p>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Del Pana Barber Club. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       MODAL INTERACTIVO: RESERVA DE CITA (PREPARADO PARA WHATSAPP / SISTEMA EXTERNO)
+       ========================================================= -->
+  <div class="modal" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Cerrar ventana de reserva">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-header">
+        <img src="Images/Logo icono.png" alt="" class="modal-crest" width="44" height="56">
+        <p class="section-kicker">
+          <span class="kicker-slashes" aria-hidden="true">//</span>
+          <span>RESERVAS</span>
+          <span class="kicker-slashes" aria-hidden="true">//</span>
+        </p>
+        <h3 class="modal-title" id="booking-modal-title">AGENDA TU CITA</h3>
+        <p class="modal-subtitle">Selecciona el servicio que deseas para preparar tu solicitud de reserva.</p>
+      </div>
+
+      <form class="booking-form" id="booking-form">
+        <div class="form-group">
+          <label for="booking-service">Servicio</label>
+          <select id="booking-service" name="service" required>
+            <option value="Corte personalizado">Corte personalizado</option>
+            <option value="Arreglo de barba">Arreglo de barba</option>
+            <option value="Afeitado tradicional">Afeitado tradicional</option>
+            <option value="Cuidado masculino">Cuidado masculino</option>
+            <option value="Experiencia completa (Corte + Barba)">Experiencia completa (Corte + Barba)</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="booking-name">Tu nombre</label>
+            <input type="text" id="booking-name" name="name" placeholder="Ej. Carlos" autocomplete="name">
+          </div>
+          <div class="form-group">
+            <label for="booking-preference">Jornada preferida</label>
+            <select id="booking-preference" name="preference">
+              <option value="En la mañana">En la mañana</option>
+              <option value="En la tarde">En la tarde</option>
+              <option value="Al final del día">Al final del día</option>
+            </select>
+          </div>
+        </div>
+
+        <p class="booking-config-note" id="booking-config-note" hidden></p>
+
+        <button type="submit" class="btn btn-booking-hero btn-full">
+          <span>Continuar a reserva</span>
+          <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="13 6 19 12 13 18"></polyline>
+          </svg>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL: CONÓCENOS (ESENCIA DEL PANA)
+       ========================================================= -->
+  <div class="modal" id="story-modal" role="dialog" aria-modal="true" aria-labelledby="story-modal-title" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog modal-dialog--story">
+      <button type="button" class="modal-close" data-close-modal aria-label="Cerrar ventana Conócenos">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="story-modal-body">
+        <img src="Images/Logo sello 2.png" alt="Sello Del Pana Barber Shop Est. 2026" class="story-badge" width="165" height="105">
+        <h3 class="modal-title" id="story-modal-title">TRADICIÓN, CARÁCTER Y HERMANDAD</h3>
+        <p>
+          En <strong>Del Pana Barber Club</strong> honramos el ritual clásico de la barbería con la calidez, cercanía y autenticidad que definen nuestra identidad. Cada visita está pensada para que desconectes de la rutina y salgas con la seguridad de una imagen impecable.
+        </p>
+        <p>
+          Cuidamos la conversación, la música, el pulso de la navaja y cada acabado con el respeto que merece tu estilo personal.
+        </p>
+        <div class="story-modal-actions">
+          <a href="#agenda" class="btn btn-champagne" data-close-modal data-booking-link>
+            <span>Reservar mi experiencia</span>
+            <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="13 6 19 12 13 18"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       LIGHTBOX DE GALERÍA
+       ========================================================= -->
+  <div class="modal lightbox-modal" id="lightbox-modal" role="dialog" aria-modal="true" aria-label="Vista ampliada de fotografía" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="modal-close lightbox-close" data-close-modal aria-label="Cerrar vista ampliada">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="" class="lightbox-image" id="lightbox-image">
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Scripts modulares -->
+  <script defer src="js/config.js"></script>
+  <script defer src="js/navigation.js"></script>
+  <script defer src="js/carousel.js"></script>
+  <script defer src="js/modal.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>
